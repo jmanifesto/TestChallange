@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-11-28 10:27 UTC, 333 Angebote in der Historie.
+Stand: 2026-11-28 18:57 UTC, 334 Angebote in der Historie.
 
 ## Profil 'dev' (3 aktuelle Treffer)
 
@@ -16,7 +16,7 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 
 | Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
 |---:|---:|---|---|---|---|---|---|
-| 389 € | 3.35 | L14 Gen 2 | i5-1135G7 | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-l14-gen-2-intel/de-50.063-b/) |
+| 279 € | 2.55 | T590 | i5-8265U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t590/de-33.530-c/) |
 
 ## Beste Preis-Leistung (letzte 14 Tage)
 
