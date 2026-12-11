@@ -1,31 +1,26 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-11 03:26 UTC, 396 Angebote in der Historie.
+Stand: 2026-12-11 20:52 UTC, 398 Angebote in der Historie.
 
-## Profil 'dev' (5 aktuelle Treffer)
+## Profil 'dev' (6 aktuelle Treffer)
 
 Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. Mindestens 32 GB RAM, i7-Klasse oder staerker, grosse SSD.
 
 | Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
 |---:|---:|---|---|---|---|---|---|
+| 499 € | 5.15 | T14s Gen 1 | Ryzen 7 PRO 4750U | 32/1000 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14s-gen-1-amd/de-42.496-b/) |
 | 650 € | 3.97 | T14 | Ryzen 7 PRO 4750U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-ryzen-4750u/) |
-| 889 € | 3.77 | T14 Gen 4 | Ryzen 7 PRO 7840U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/) |
 | 750 € | 3.69 | T14 Gen 4 | i7-1365U | 32/1000 GB | 14.0 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-t14-g4-14-laptop-fingerprint-reader-lte-ir-cam-intel-i7-1365u-32gb-ram-1tb-m2-ssd-2x-usb-c-tb-4-refurbished-2890594) |
 | 879 € | 3.67 | P15 | i7-11850H | 32/1024 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-p15-gen-2i-15-6-i7-11850h-32-gb-ram-1024-gb-ssd) |
-| 907 € | 2.56 | P15 Gen 1 | i7-10850H | 32/512 GB | 15.6 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-p15-g1-10850h/) |
+| 918 € | 3.66 | T14 Gen 4 | Ryzen 7 PRO 7840U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/) |
+| 750 € | 3.04 | P15 Gen 1 | i7-10850H | 32/512 GB | 15.6 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-p15-g1-10850h/) |
 
-## Neu in diesem Lauf (8)
+## Neu in diesem Lauf (2)
 
 | Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
 |---:|---:|---|---|---|---|---|---|
-| 179 € | 4.62 | T480 | i7-8550U | 16/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t480-14-0-i7-8550u-16-gb-ram-256-gb-nvme-705789) |
-| 199 € | 4.25 | T590 | i5-8365U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t590-15-6-i5-8365u-16-gb-ram-256-gb-ssd-712596) |
-| 349 € | 3.85 | T15 | i5-1145G7 | 16/512 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t15-gen-2i-15-6-i5-1145g7-16-gb-ram-512-gb-ssd) |
-| 599 € | 3.32 | T14 Gen 4 | i5-1335U | 16/512 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t14-gen-4-14-i5-1335u-16-gb-ram-512-gb-ssd) |
-| 239 € | 2.8 | T480 | i5-8250U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t480/de-28.502-b/) |
-| 399 € | 2.62 | T15 Gen 1 | i5-10310U | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t15-gen-1/de-33.299-b/) |
-| 179 € | - | T495 | ? | 8/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t495-14-ryzen-3-3300u-8-gb-ram-256-gb-ssd) |
-| 499 € | - | L15 Gen 3 | Ryzen 5 PRO 5675U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-l15-gen-3-amd/de-48.720-a/) |
+| 499 € | 5.15 | T14s Gen 1 | Ryzen 7 PRO 4750U | 32/1000 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14s-gen-1-amd/de-42.496-b/) |
+| 239 € | 2.8 | T480 | i5-8250U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t480/de-33.317-b/) |
 
 ## Beste Preis-Leistung (letzte 14 Tage)
 
@@ -34,6 +29,7 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 179 € | 5.88 | L13 Gen 2 | i5-1135G7 | 16/256 GB | 13.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l13-gen-2-13-i5-1135g7-16-gb-256-gb-ssd) |
 | 280 € | 5.63 | L14 Gen 3 | i5-1245U | 16/256 GB | 14.0 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-l14-gen-3-2890343) |
 | 299 € | 5.31 | L13 Gen 3 | i5-1245U | 16/250 GB | 13.3 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-l13-gen-3-intel-133-zoll-intel-core-i5-1245u-at-44-ghz-16-gb-ddr4-250-gb-ssd-windows-11-refurbished-zustand-gut-2842288) |
+| 499 € | 5.15 | T14s Gen 1 | Ryzen 7 PRO 4750U | 32/1000 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14s-gen-1-amd/de-42.496-b/) |
 | 180 € | 5.11 | X390 | i7-8565U | 16/512 GB | 13.3 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-x390-133-fhd-ips-i7-8565u-16gb-ram-512gb-ssd-lte-windows-11-refurbished-akzeptabel-layout-unklar-2872809) |
 | 95 € | 5.08 | X270 | i5-6300U | 16/256 GB | 12.5 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-x270-12-i5-6300u-16-gb-ram-256-gb-ssd-708505) |
 | 269 € | 5.07 | L13 Gen 2 | i5-1135G7 | 16/1000 GB | 13.0 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-l13-g2-13-laptop-ab-269eur-intel-i5-1135g7-bzw-1145g7-16gb-ram-256gb-bis-1tb-m2-ssd-tb-4-refurbished-zustand-b-2852729) |
@@ -55,7 +51,6 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 199 € | 4.25 | T590 | i5-8365U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t590-15-6-i5-8365u-16-gb-ram-256-gb-ssd-712596) |
 | 289 € | 4.22 | L14 Gen 2 | i5-1135G7 | 16/256 GB |  | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l14-gen2-14-i5-1135g7-16-gb-ram-256-gb-ssd) |
 | 199 € | 4.18 | L590 | i5-8265U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l590-15-6-i5-8265u-16-gb-ram-256-gb-ssd) |
-| 309 € | 4.16 | T14 Gen 2 | i5-1145G7 | 16/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t14-gen-2-14-i5-1145g7-16-gb-256-gb-ssd) |
 
 ## Bis 250 € mit 16 GB
 
