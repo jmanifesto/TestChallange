@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-16 01:10 UTC, 410 Angebote in der Historie.
+Stand: 2026-12-16 12:23 UTC, 412 Angebote in der Historie.
 
 ## Profil 'dev' (5 aktuelle Treffer)
 
@@ -14,18 +14,12 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 879 € | 3.67 | P15 | i7-11850H | 32/1024 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-p15-gen-2i-15-6-i7-11850h-32-gb-ram-1024-gb-ssd) |
 | 918 € | 3.66 | T14 Gen 4 | Ryzen 7 PRO 7840U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/) |
 
-## Neu in diesem Lauf (8)
+## Neu in diesem Lauf (2)
 
 | Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
 |---:|---:|---|---|---|---|---|---|
-| 199 € | 3.23 | T480 | i5-8350U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t480/de-33.517-c/) |
-| 209 € | 3.14 | T590 | i5-8265U | 8/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t590-15-6-i5-8265u-8-gb-ram-256-gb-ssd-715973) |
-| 279 € | 2.66 | X13 Gen 1 | i5-10210U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-x13-yoga-gen-1/de-34.447-c/) |
-| 699 € | 2.61 | X13 Gen 3 | i5-1245U | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-x13-yoga-gen-3/de-49.973-a/) |
-| 419 € | 2.52 | X1 Yoga Gen 5 | i5-10310U | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-x1-yoga-gen-5/de-48.558-c/) |
-| 299 € | 2.43 | T490 | i5-8265U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t490/de-35.410-c/) |
-| 339 € | 2.41 | X13 Gen 1 | i5-10210U | 8/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-x13-gen-1-intel/de-39.033-b/) |
-| 649 € | - | ? | i7-9750H | 32/1000 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-p1-gen-2/de-45.351-c/) |
+| 729 € | 2.91 | T14s Gen 3 | Ryzen 5 PRO 6650U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14s-gen-3-amd/de-44.642-a/) |
+| 399 € | 2.78 | T15 Gen 1 | i5-10310U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t15-gen-1/de-40.014-b/) |
 
 ## Beste Preis-Leistung (letzte 14 Tage)
 
@@ -53,9 +47,9 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 199 € | 4.41 | X1 Yoga Gen 4 | i5-8365U | 16/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-x1-yoga-4th-14-i5-8365u-16-gb-ram-256-gb-ssd-712624) |
 | 209 € | 4.27 | X1 Yoga Gen 4 | i5-8365U | 16/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-x1-yoga-4th-14-i5-8365u-16-gb-ram-256-gb-ssd-713444) |
 | 199 € | 4.25 | T590 | i5-8365U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t590-15-6-i5-8365u-16-gb-ram-256-gb-ssd-712596) |
+| 399 € | 4.24 | T14 Gen 1 | Ryzen 5 PRO 4650U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14-gen-1-amd/de-39.504-b/) |
 | 289 € | 4.22 | L14 Gen 2 | i5-1135G7 | 16/256 GB |  | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l14-gen2-14-i5-1135g7-16-gb-ram-256-gb-ssd) |
 | 199 € | 4.18 | L590 | i5-8265U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l590-15-6-i5-8265u-16-gb-ram-256-gb-ssd) |
-| 439 € | 4.15 | T14 Gen 2 | Ryzen 5 PRO 5650U | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14-gen-2-amd/de-37.153-c/) |
 
 ## Bis 250 € mit 16 GB
 
