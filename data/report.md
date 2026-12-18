@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-18 18:54 UTC, 420 Angebote in der Historie.
+Stand: 2026-12-18 22:47 UTC, 421 Angebote in der Historie.
 
 ## Profil 'dev' (4 aktuelle Treffer)
 
@@ -12,6 +12,12 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 650 € | 3.97 | T14 | Ryzen 7 PRO 4750U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-ryzen-4750u/) |
 | 750 € | 3.69 | T14 Gen 4 | i7-1365U | 32/1000 GB | 14.0 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-t14-g4-14-laptop-fingerprint-reader-lte-ir-cam-intel-i7-1365u-32gb-ram-1tb-m2-ssd-2x-usb-c-tb-4-refurbished-2890594) |
 | 917 € | 3.67 | T14 Gen 4 | Ryzen 7 PRO 7840U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/) |
+
+## Neu in diesem Lauf (1)
+
+| Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
+|---:|---:|---|---|---|---|---|---|
+| 379 € | 2.69 | L13 | i5-10210U | 16/256 GB | 13.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l13-13-i5-10210u-16-gb-256-gb-ssd) |
 
 ## Beste Preis-Leistung (letzte 14 Tage)
 
