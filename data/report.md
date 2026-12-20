@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-20 13:18 UTC, 421 Angebote in der Historie.
+Stand: 2026-12-20 18:22 UTC, 421 Angebote in der Historie.
 
 ## Profil 'dev' (4 aktuelle Treffer)
 
