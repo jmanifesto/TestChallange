@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-19 22:07 UTC, 421 Angebote in der Historie.
+Stand: 2026-12-20 06:18 UTC, 421 Angebote in der Historie.
 
 ## Profil 'dev' (4 aktuelle Treffer)
 
@@ -62,7 +62,6 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 199 € | 4.18 | L590 | i5-8265U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l590-15-6-i5-8265u-16-gb-ram-256-gb-ssd) |
 | 230 € | 4.1 | X390 | i7-8565U | 16/512 GB | 13.0 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-x390-13-zoll-laptop-mit-windows-11-lte-intel-i7-8565u-16gb-ddr4-ram-512gb-ssd-2x-usb-c-refurbished-2887671) |
 | 237 € | 4.01 | X390 | i5-8365U | 16/256 GB | 13.3 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-x390-yoga-refurbished-i5-8365u-16-gb-ram-256-gb-ssd-133-fhd-touch-stift-win-11-pro-fur-23672-eur-2889693) |
-| 235 € | 4.0 | T14 | i5-10210U | 16/256 GB | 14.0 | mydealz | [Link](https://www.mydealz.de/deals/lenovo-thinkpad-t14-14-laptop-ab-239eur-intel-i5-10210u-16gb-ram-aufrustbar-m2-ssd-2x-usb-c-tb3-refurbished-gut-bis-hervorragend-2837430) |
 | 219 € | 3.98 | E490 | i5-8365U | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-e490/de-37.612-c/) |
 | 229 € | 3.8 | L590 | i5-8265U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l590-15-6-i5-8265u-16-gb-ram-256-gb-ssd-715657) |
 | 249 € | 3.72 | T480s | i5-8350U | 16/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t480s-14-i5-8350u-16-gb-ram-256-gb-ssd-711249) |
