@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-22 08:52 UTC, 425 Angebote in der Historie.
+Stand: 2026-12-22 16:45 UTC, 425 Angebote in der Historie.
 
 ## Profil 'dev' (3 aktuelle Treffer)
 
@@ -40,7 +40,7 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 209 € | 4.27 | X1 Yoga Gen 4 | i5-8365U | 16/256 GB | 14.0 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-x1-yoga-4th-14-i5-8365u-16-gb-ram-256-gb-ssd-713444) |
 | 199 € | 4.25 | T590 | i5-8365U | 16/256 GB | 15.6 | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-t590-15-6-i5-8365u-16-gb-ram-256-gb-ssd-712596) |
 | 399 € | 4.24 | T14 Gen 1 | Ryzen 5 PRO 4650U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14-gen-1-amd/de-39.504-b/) |
-| 289 € | 4.22 | L14 Gen 2 | i5-1135G7 | 16/256 GB |  | hardware-online-shop | [Link](https://www.hardware-online-shop.de/p/lenovo-thinkpad-l14-gen2-14-i5-1135g7-16-gb-ram-256-gb-ssd) |
+| 401 € | 4.23 | T14s Gen 1 | Ryzen 5 PRO 4650U | 16/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14s-g1-4650u/) |
 
 ## Bis 250 € mit 16 GB
 
