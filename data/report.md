@@ -1,8 +1,8 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-23 17:16 UTC, 426 Angebote in der Historie.
+Stand: 2026-12-23 21:58 UTC, 426 Angebote in der Historie.
 
-## Profil 'dev' (4 aktuelle Treffer)
+## Profil 'dev' (3 aktuelle Treffer)
 
 Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. Mindestens 32 GB RAM, i7-Klasse oder staerker, grosse SSD.
 
@@ -11,13 +11,6 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 499 € | 5.15 | T14s Gen 1 | Ryzen 7 PRO 4750U | 32/1000 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-t14s-gen-1-amd/de-42.496-b/) |
 | 650 € | 3.97 | T14 | Ryzen 7 PRO 4750U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-ryzen-4750u/) |
 | 917 € | 3.67 | T14 Gen 4 | Ryzen 7 PRO 7840U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/) |
-| 670 € | 3.35 | P15 Gen 1 | i7-10850H | 32/512 GB | 15.6 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-p15-g1-10850h/) |
-
-## Neu in diesem Lauf (1)
-
-| Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
-|---:|---:|---|---|---|---|---|---|
-| 399 € | - | L15 Gen 3 | Ryzen 5 PRO 5675U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-l15-gen-3-amd/de-48.720-c/) |
 
 ## Beste Preis-Leistung (letzte 14 Tage)
 
