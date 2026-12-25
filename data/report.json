@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:06:06.230677+00:00",
+ "generated_at": "2026-12-25T10:30:08.843866+00:00",
  "history_count": 424,
  "profile": "dev",
  "profile_description": "Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. Mindestens 32 GB RAM, i7-Klasse oder staerker, grosse SSD.",
@@ -47,7 +47,7 @@
      "label": ""
     },
     {
-     "price": 902.22,
+     "price": 903.77,
      "value_score": 3.72,
      "model": "T14 Gen 4",
      "cpu": "Ryzen 7 PRO 7840U",
@@ -58,11 +58,30 @@
      "source": "refurbed",
      "url": "https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/",
      "title": "Lenovo Thinkpad T14 G4 | Ryzen 7 PRO 7840U | 14\"",
-     "published": "2026-12-24T22:54:07.286023+00:00",
+     "published": "2026-12-25T10:30:03.744197+00:00",
      "cpu_score": 24000,
      "baseline_price": null,
      "first_seen": "2026-10-25T16:22:24.768200+00:00",
-     "last_seen": "2026-12-24T22:54:07.298075+00:00",
+     "last_seen": "2026-12-25T10:30:03.755370+00:00",
+     "label": ""
+    },
+    {
+     "price": 684.99,
+     "value_score": 3.29,
+     "model": "P15 Gen 1",
+     "cpu": "i7-10850H",
+     "ram_gb": 32,
+     "ssd_gb": 512,
+     "screen_in": 15.6,
+     "grade": null,
+     "source": "refurbed",
+     "url": "https://www.refurbed.de/p/lenovo-thinkpad-p15-g1-10850h/",
+     "title": "Lenovo ThinkPad P15 G1 | i7-10850H | 15.6\"",
+     "published": "2026-12-25T10:30:03.742531+00:00",
+     "cpu_score": 13000,
+     "baseline_price": null,
+     "first_seen": "2026-10-25T16:22:24.759947+00:00",
+     "last_seen": "2026-12-25T10:30:03.749469+00:00",
      "label": ""
     }
    ]
@@ -87,7 +106,7 @@
      "cpu_score": 14500,
      "baseline_price": null,
      "first_seen": "2026-12-06T17:07:54.194749+00:00",
-     "last_seen": "2026-12-25T03:05:49.631614+00:00",
+     "last_seen": "2026-12-25T10:29:52.677431+00:00",
      "label": ""
     },
     {
@@ -106,7 +125,7 @@
      "cpu_score": 14500,
      "baseline_price": null,
      "first_seen": "2026-09-21T16:38:47+02:00",
-     "last_seen": "2026-12-25T03:05:49.722641+00:00",
+     "last_seen": "2026-12-25T10:29:52.810954+00:00",
      "label": ""
     },
     {
@@ -144,7 +163,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-11-16T20:28:47.418392+00:00",
-     "last_seen": "2026-12-25T03:05:49.664768+00:00",
+     "last_seen": "2026-12-25T10:29:52.735960+00:00",
      "label": ""
     },
     {
@@ -163,7 +182,7 @@
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-12T07:37:28+02:00",
-     "last_seen": "2026-12-25T03:05:49.713040+00:00",
+     "last_seen": "2026-12-25T10:29:52.796646+00:00",
      "label": ""
     },
     {
@@ -197,11 +216,11 @@
      "source": "afb",
      "url": "https://www.afbshop.de/lenovo-thinkpad-t14s-gen-1-amd/de-43.539-c/",
      "title": "Lenovo ThinkPad T14s Gen 1 AMD",
-     "published": "2026-12-25T03:06:06.218813+00:00",
+     "published": "2026-12-25T10:30:08.824324+00:00",
      "cpu_score": 13500,
      "baseline_price": 319.0,
      "first_seen": "2026-12-20T22:23:27.907488+00:00",
-     "last_seen": "2026-12-25T03:06:06.222997+00:00",
+     "last_seen": "2026-12-25T10:30:08.829094+00:00",
      "label": ""
     },
     {
@@ -220,7 +239,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-01T06:28:18+02:00",
-     "last_seen": "2026-12-25T03:05:49.657625+00:00",
+     "last_seen": "2026-12-25T10:29:52.726526+00:00",
      "label": ""
     },
     {
@@ -258,7 +277,7 @@
      "cpu_score": 6700,
      "baseline_price": null,
      "first_seen": "2026-09-26T07:57:51+02:00",
-     "last_seen": "2026-12-25T03:05:49.718694+00:00",
+     "last_seen": "2026-12-25T10:29:52.804330+00:00",
      "label": ""
     },
     {
@@ -277,7 +296,7 @@
      "cpu_score": 27000,
      "baseline_price": null,
      "first_seen": "2026-11-06T09:23:44.834462+00:00",
-     "last_seen": "2026-12-25T03:05:49.687147+00:00",
+     "last_seen": "2026-12-25T10:29:52.764566+00:00",
      "label": ""
     },
     {
@@ -296,7 +315,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-15T06:27:59+02:00",
-     "last_seen": "2026-12-25T03:05:49.685680+00:00",
+     "last_seen": "2026-12-25T10:29:52.762411+00:00",
      "label": ""
     },
     {
@@ -349,11 +368,11 @@
      "source": "refurbed",
      "url": "https://www.refurbed.de/p/lenovo-thinkpad-t14s-g1-4650u/",
      "title": "Lenovo Thinkpad T14s G1 | Ryzen 5 PRO 4650U | 14\"",
-     "published": "2026-12-24T22:54:07.287111+00:00",
+     "published": "2026-12-25T10:30:03.744924+00:00",
      "cpu_score": 13500,
      "baseline_price": null,
      "first_seen": "2026-10-25T16:22:24.770870+00:00",
-     "last_seen": "2026-12-24T22:54:07.300887+00:00",
+     "last_seen": "2026-12-25T10:30:03.757959+00:00",
      "label": ""
     },
     {
@@ -372,7 +391,7 @@
      "cpu_score": 9862,
      "baseline_price": null,
      "first_seen": "2026-09-21T19:09:04+02:00",
-     "last_seen": "2026-12-25T03:05:49.721596+00:00",
+     "last_seen": "2026-12-25T10:29:52.809016+00:00",
      "label": ""
     },
     {
@@ -391,7 +410,7 @@
      "cpu_score": 7173,
      "baseline_price": null,
      "first_seen": "2026-10-25T22:33:24.282983+00:00",
-     "last_seen": "2026-12-25T03:05:49.694949+00:00",
+     "last_seen": "2026-12-25T10:29:52.774641+00:00",
      "label": ""
     },
     {
@@ -410,7 +429,7 @@
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T08:18:39+01:00",
-     "last_seen": "2026-12-25T03:05:49.699425+00:00",
+     "last_seen": "2026-12-25T10:29:52.780148+00:00",
      "label": ""
     },
     {
@@ -501,11 +520,11 @@
      "source": "afb",
      "url": "https://www.afbshop.de/lenovo-thinkpad-t14-gen-1-amd/de-39.504-b/",
      "title": "Lenovo ThinkPad T14 Gen 1 AMD",
-     "published": "2026-12-25T03:06:02.192548+00:00",
+     "published": "2026-12-25T10:30:04.954749+00:00",
      "cpu_score": 13500,
      "baseline_price": 449.0,
      "first_seen": "2026-10-29T00:56:34.208093+00:00",
-     "last_seen": "2026-12-25T03:06:02.199084+00:00",
+     "last_seen": "2026-12-25T10:30:04.968117+00:00",
      "label": ""
     },
     {
@@ -520,11 +539,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-l14-gen2-14-i5-1135g7-16-gb-ram-256-gb-ssd",
      "title": "Lenovo Thinkpad L14 Gen2 | 14 | i5-1135G7 | 16 GB RAM | 256 GB SSD",
-     "published": "2026-12-25T03:05:57.444362+00:00",
+     "published": "2026-12-25T10:30:02.465194+00:00",
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-25T16:22:23.678253+00:00",
-     "last_seen": "2026-12-25T03:05:57.452007+00:00",
+     "last_seen": "2026-12-25T10:30:02.480058+00:00",
      "label": ""
     },
     {
@@ -543,7 +562,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-11-17T13:25:17.416988+00:00",
-     "last_seen": "2026-12-25T03:05:49.662775+00:00",
+     "last_seen": "2026-12-25T10:29:52.732962+00:00",
      "label": ""
     }
    ]
@@ -568,7 +587,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-11-16T20:28:47.418392+00:00",
-     "last_seen": "2026-12-25T03:05:49.664768+00:00",
+     "last_seen": "2026-12-25T10:29:52.735960+00:00",
      "label": ""
     },
     {
@@ -606,7 +625,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-01T06:28:18+02:00",
-     "last_seen": "2026-12-25T03:05:49.657625+00:00",
+     "last_seen": "2026-12-25T10:29:52.726526+00:00",
      "label": ""
     },
     {
@@ -625,7 +644,7 @@
      "cpu_score": 6700,
      "baseline_price": null,
      "first_seen": "2026-09-26T07:57:51+02:00",
-     "last_seen": "2026-12-25T03:05:49.718694+00:00",
+     "last_seen": "2026-12-25T10:29:52.804330+00:00",
      "label": ""
     },
     {
@@ -663,7 +682,7 @@
      "cpu_score": 7173,
      "baseline_price": null,
      "first_seen": "2026-10-25T22:33:24.282983+00:00",
-     "last_seen": "2026-12-25T03:05:49.694949+00:00",
+     "last_seen": "2026-12-25T10:29:52.774641+00:00",
      "label": ""
     },
     {
@@ -682,7 +701,7 @@
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T08:18:39+01:00",
-     "last_seen": "2026-12-25T03:05:49.699425+00:00",
+     "last_seen": "2026-12-25T10:29:52.780148+00:00",
      "label": ""
     },
     {
@@ -758,7 +777,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-03T13:23:33.548918+00:00",
-     "last_seen": "2026-12-25T03:05:49.637309+00:00",
+     "last_seen": "2026-12-25T10:29:52.689418+00:00",
      "label": ""
     },
     {
@@ -777,7 +796,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-05T17:58:22.522955+00:00",
-     "last_seen": "2026-12-25T03:05:49.633028+00:00",
+     "last_seen": "2026-12-25T10:29:52.681181+00:00",
      "label": ""
     },
     {
@@ -811,11 +830,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-t480s-14-i5-8350u-16-gb-ram-256-gb-ssd-711249",
      "title": "LENOVO ThinkPad T480s | 14\" | i5-8350U | 16 GB RAM | 256 GB SSD Mehrere Varianten vorhanden",
-     "published": "2026-12-25T03:05:54.611060+00:00",
+     "published": "2026-12-25T10:29:56.805407+00:00",
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T16:22:18.241137+00:00",
-     "last_seen": "2026-12-25T03:05:54.619675+00:00",
+     "last_seen": "2026-12-25T10:29:57.819435+00:00",
      "label": ""
     },
     {
@@ -830,11 +849,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-t580-15-6-i5-8350u-16-gb-ram-256-gb-ssd-713019",
      "title": "Lenovo ThinkPad T580 | 15,6\" | i5-8350U | 16 GB RAM | 256 GB SSD Mehrere Varianten vorhanden",
-     "published": "2026-12-25T03:05:54.611648+00:00",
+     "published": "2026-12-25T10:29:56.806095+00:00",
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-12-14T07:52:37.303333+00:00",
-     "last_seen": "2026-12-25T03:05:54.621158+00:00",
+     "last_seen": "2026-12-25T10:29:57.822669+00:00",
      "label": ""
     }
    ]
