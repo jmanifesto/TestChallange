@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T06:30:03.474761+00:00",
- "history_count": 414,
+ "generated_at": "2026-12-28T17:48:20.384695+00:00",
+ "history_count": 416,
  "profile": "dev",
  "profile_description": "Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. Mindestens 32 GB RAM, i7-Klasse oder staerker, grosse SSD.",
  "sections": [
@@ -28,7 +28,7 @@
      "label": ""
     },
     {
-     "price": 901.88,
+     "price": 903.13,
      "value_score": 3.72,
      "model": "T14 Gen 4",
      "cpu": "Ryzen 7 PRO 7840U",
@@ -39,12 +39,50 @@
      "source": "refurbed",
      "url": "https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/",
      "title": "Lenovo Thinkpad T14 G4 | Ryzen 7 PRO 7840U | 14\"",
-     "published": "2026-12-27T23:52:11.525244+00:00",
+     "published": "2026-12-28T17:48:14.530146+00:00",
      "cpu_score": 24000,
      "baseline_price": null,
      "first_seen": "2026-10-25T16:22:24.768200+00:00",
-     "last_seen": "2026-12-27T23:52:11.544308+00:00",
+     "last_seen": "2026-12-28T17:48:14.645713+00:00",
      "label": ""
+    }
+   ]
+  },
+  {
+   "key": "new",
+   "title": "Neu in diesem Lauf",
+   "rows": [
+    {
+     "price": 299.0,
+     "value_score": 3.61,
+     "model": "T14s Gen 1",
+     "cpu": "i5-10310U",
+     "ram_gb": 16,
+     "ssd_gb": 512,
+     "screen_in": 14.0,
+     "grade": null,
+     "source": "hardware-online-shop",
+     "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-t14s-gen-1-14-i5-10310u-16-gb-512-gb-nvme-702910",
+     "title": "Lenovo ThinkPad T14s Gen 1 | 14\" | i5-10310U | 16 GB RAM | 512 GB SSD Mehrere Varianten vorhanden",
+     "published": "2026-12-28T17:48:07.156239+00:00",
+     "cpu_score": 6700,
+     "label": ""
+    },
+    {
+     "price": 329.0,
+     "value_score": 3.05,
+     "model": "X1 Yoga Gen 5",
+     "cpu": "i5-10310U",
+     "ram_gb": 16,
+     "ssd_gb": 250,
+     "screen_in": null,
+     "grade": null,
+     "source": "afb",
+     "url": "https://www.afbshop.de/lenovo-thinkpad-x1-yoga-gen-5/de-40.355-b/",
+     "title": "Lenovo ThinkPad X1 Yoga Gen 5",
+     "published": "2026-12-28T17:48:16.319006+00:00",
+     "cpu_score": 6700,
+     "label": "-21% vs. Median"
     }
    ]
   },
@@ -68,7 +106,7 @@
      "cpu_score": 14500,
      "baseline_price": null,
      "first_seen": "2026-12-06T17:07:54.194749+00:00",
-     "last_seen": "2026-12-28T06:29:45.728873+00:00",
+     "last_seen": "2026-12-28T17:48:02.671522+00:00",
      "label": ""
     },
     {
@@ -87,7 +125,7 @@
      "cpu_score": 14500,
      "baseline_price": null,
      "first_seen": "2026-09-21T16:38:47+02:00",
-     "last_seen": "2026-12-28T06:29:45.821358+00:00",
+     "last_seen": "2026-12-28T17:48:02.791163+00:00",
      "label": ""
     },
     {
@@ -106,7 +144,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-11-16T20:28:47.418392+00:00",
-     "last_seen": "2026-12-28T06:29:45.762621+00:00",
+     "last_seen": "2026-12-28T17:48:02.716525+00:00",
      "label": ""
     },
     {
@@ -125,7 +163,7 @@
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-12T07:37:28+02:00",
-     "last_seen": "2026-12-28T06:29:45.811482+00:00",
+     "last_seen": "2026-12-28T17:48:02.778455+00:00",
      "label": ""
     },
     {
@@ -159,11 +197,11 @@
      "source": "afb",
      "url": "https://www.afbshop.de/lenovo-thinkpad-t14s-gen-1-amd/de-43.539-c/",
      "title": "Lenovo ThinkPad T14s Gen 1 AMD",
-     "published": "2026-12-28T06:30:03.462981+00:00",
+     "published": "2026-12-28T17:48:20.233219+00:00",
      "cpu_score": 13500,
      "baseline_price": 319.0,
      "first_seen": "2026-12-20T22:23:27.907488+00:00",
-     "last_seen": "2026-12-28T06:30:03.467160+00:00",
+     "last_seen": "2026-12-28T17:48:20.237651+00:00",
      "label": ""
     },
     {
@@ -182,7 +220,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-01T06:28:18+02:00",
-     "last_seen": "2026-12-28T06:29:45.755088+00:00",
+     "last_seen": "2026-12-28T17:48:02.707007+00:00",
      "label": ""
     },
     {
@@ -220,7 +258,7 @@
      "cpu_score": 6700,
      "baseline_price": null,
      "first_seen": "2026-09-26T07:57:51+02:00",
-     "last_seen": "2026-12-28T06:29:45.817304+00:00",
+     "last_seen": "2026-12-28T17:48:02.785673+00:00",
      "label": ""
     },
     {
@@ -239,7 +277,7 @@
      "cpu_score": 27000,
      "baseline_price": null,
      "first_seen": "2026-11-06T09:23:44.834462+00:00",
-     "last_seen": "2026-12-28T06:29:45.785421+00:00",
+     "last_seen": "2026-12-28T17:48:02.745169+00:00",
      "label": ""
     },
     {
@@ -258,7 +296,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-15T06:27:59+02:00",
-     "last_seen": "2026-12-28T06:29:45.783832+00:00",
+     "last_seen": "2026-12-28T17:48:02.743107+00:00",
      "label": ""
     },
     {
@@ -296,7 +334,7 @@
      "cpu_score": 9862,
      "baseline_price": null,
      "first_seen": "2026-09-21T19:09:04+02:00",
-     "last_seen": "2026-12-28T06:29:45.820230+00:00",
+     "last_seen": "2026-12-28T17:48:02.789594+00:00",
      "label": ""
     },
     {
@@ -315,7 +353,7 @@
      "cpu_score": 7173,
      "baseline_price": null,
      "first_seen": "2026-10-25T22:33:24.282983+00:00",
-     "last_seen": "2026-12-28T06:29:45.793331+00:00",
+     "last_seen": "2026-12-28T17:48:02.754968+00:00",
      "label": ""
     },
     {
@@ -334,7 +372,7 @@
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T08:18:39+01:00",
-     "last_seen": "2026-12-28T06:29:45.797692+00:00",
+     "last_seen": "2026-12-28T17:48:02.760359+00:00",
      "label": ""
     },
     {
@@ -444,11 +482,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-l14-gen2-14-i5-1135g7-16-gb-ram-256-gb-ssd",
      "title": "Lenovo Thinkpad L14 Gen2 | 14 | i5-1135G7 | 16 GB RAM | 256 GB SSD",
-     "published": "2026-12-28T06:29:55.225788+00:00",
+     "published": "2026-12-28T17:48:12.629893+00:00",
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-25T16:22:23.678253+00:00",
-     "last_seen": "2026-12-28T06:29:55.233609+00:00",
+     "last_seen": "2026-12-28T17:48:12.641811+00:00",
      "label": ""
     },
     {
@@ -467,7 +505,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-11-17T13:25:17.416988+00:00",
-     "last_seen": "2026-12-28T06:29:45.760511+00:00",
+     "last_seen": "2026-12-28T17:48:02.713654+00:00",
      "label": ""
     },
     {
@@ -486,7 +524,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-03T13:23:33.548918+00:00",
-     "last_seen": "2026-12-28T06:29:45.734486+00:00",
+     "last_seen": "2026-12-28T17:48:02.680214+00:00",
      "label": ""
     },
     {
@@ -501,11 +539,11 @@
      "source": "afb",
      "url": "https://www.afbshop.de/lenovo-thinkpad-t14-gen-2-amd/de-37.153-c/",
      "title": "Lenovo ThinkPad T14 Gen 2 AMD",
-     "published": "2026-12-28T06:30:03.465883+00:00",
+     "published": "2026-12-28T17:48:20.236303+00:00",
      "cpu_score": 15500,
      "baseline_price": null,
      "first_seen": "2026-12-06T00:03:17.400428+00:00",
-     "last_seen": "2026-12-28T06:30:03.472204+00:00",
+     "last_seen": "2026-12-28T17:48:20.379411+00:00",
      "label": ""
     },
     {
@@ -549,7 +587,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-11-16T20:28:47.418392+00:00",
-     "last_seen": "2026-12-28T06:29:45.762621+00:00",
+     "last_seen": "2026-12-28T17:48:02.716525+00:00",
      "label": ""
     },
     {
@@ -587,7 +625,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-01T06:28:18+02:00",
-     "last_seen": "2026-12-28T06:29:45.755088+00:00",
+     "last_seen": "2026-12-28T17:48:02.707007+00:00",
      "label": ""
     },
     {
@@ -606,7 +644,7 @@
      "cpu_score": 6700,
      "baseline_price": null,
      "first_seen": "2026-09-26T07:57:51+02:00",
-     "last_seen": "2026-12-28T06:29:45.817304+00:00",
+     "last_seen": "2026-12-28T17:48:02.785673+00:00",
      "label": ""
     },
     {
@@ -625,7 +663,7 @@
      "cpu_score": 7173,
      "baseline_price": null,
      "first_seen": "2026-10-25T22:33:24.282983+00:00",
-     "last_seen": "2026-12-28T06:29:45.793331+00:00",
+     "last_seen": "2026-12-28T17:48:02.754968+00:00",
      "label": ""
     },
     {
@@ -644,7 +682,7 @@
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T08:18:39+01:00",
-     "last_seen": "2026-12-28T06:29:45.797692+00:00",
+     "last_seen": "2026-12-28T17:48:02.760359+00:00",
      "label": ""
     },
     {
@@ -720,7 +758,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-03T13:23:33.548918+00:00",
-     "last_seen": "2026-12-28T06:29:45.734486+00:00",
+     "last_seen": "2026-12-28T17:48:02.680214+00:00",
      "label": ""
     },
     {
@@ -739,7 +777,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-05T17:58:22.522955+00:00",
-     "last_seen": "2026-12-28T06:29:45.730309+00:00",
+     "last_seen": "2026-12-28T17:48:02.674812+00:00",
      "label": ""
     },
     {
@@ -773,11 +811,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-t580-15-6-i5-8350u-16-gb-ram-256-gb-ssd-713019",
      "title": "Lenovo ThinkPad T580 | 15,6\" | i5-8350U | 16 GB RAM | 256 GB SSD Mehrere Varianten vorhanden",
-     "published": "2026-12-28T06:29:52.513182+00:00",
+     "published": "2026-12-28T17:48:07.157435+00:00",
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-12-14T07:52:37.303333+00:00",
-     "last_seen": "2026-12-28T06:29:52.522272+00:00",
+     "last_seen": "2026-12-28T17:48:09.820618+00:00",
      "label": ""
     }
    ]
