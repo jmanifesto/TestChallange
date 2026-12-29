@@ -1,6 +1,6 @@
 # ThinkPad-Deals Report
 
-Stand: 2026-12-29 18:00 UTC, 416 Angebote in der Historie.
+Stand: 2026-12-29 23:37 UTC, 418 Angebote in der Historie.
 
 ## Profil 'dev' (3 aktuelle Treffer)
 
@@ -12,11 +12,12 @@ Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. M
 | 905 € | 3.71 | T14 Gen 4 | Ryzen 7 PRO 7840U | 32/512 GB | 14.0 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-t14-g4-7-7840u/) |
 | 692 € | 3.26 | P15 Gen 1 | i7-10850H | 32/512 GB | 15.6 | refurbed | [Link](https://www.refurbed.de/p/lenovo-thinkpad-p15-g1-10850h/) |
 
-## Neu in diesem Lauf (1)
+## Neu in diesem Lauf (2)
 
 | Preis | Pkt/100€ | Modell | CPU | RAM/SSD | Zoll | Quelle | Link |
 |---:|---:|---|---|---|---|---|---|
-| 379 € | 2.81 | E490 | i7-8565U | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-e490/de-39.742-b/) |
+| 359 € | 3.57 | L14 Gen 2 | i5-1135G7 | 16/250 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-l14-gen-2-intel/de-47.425-b/) |
+| 549 € | - | P53 | i7-9750H | 16/500 GB |  | afb | [Link](https://www.afbshop.de/lenovo-thinkpad-p53/de-39.598-b/) |
 
 ## Beste Preis-Leistung (letzte 14 Tage)
 
