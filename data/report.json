@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:10:33.370242+00:00",
+ "generated_at": "2027-01-02T13:42:37.315285+00:00",
  "history_count": 418,
  "profile": "dev",
  "profile_description": "Entwickler-Workstation: mehrere Agenten, IntelliJ, Docker, viele Browser-Tabs. Mindestens 32 GB RAM, i7-Klasse oder staerker, grosse SSD.",
@@ -68,7 +68,7 @@
      "cpu_score": 14500,
      "baseline_price": null,
      "first_seen": "2026-12-06T17:07:54.194749+00:00",
-     "last_seen": "2027-01-02T06:10:15.581203+00:00",
+     "last_seen": "2027-01-02T13:42:20.358120+00:00",
      "label": ""
     },
     {
@@ -87,7 +87,7 @@
      "cpu_score": 14500,
      "baseline_price": null,
      "first_seen": "2026-09-21T16:38:47+02:00",
-     "last_seen": "2027-01-02T06:10:15.889173+00:00",
+     "last_seen": "2027-01-02T13:42:20.462297+00:00",
      "label": ""
     },
     {
@@ -106,7 +106,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-11-16T20:28:47.418392+00:00",
-     "last_seen": "2027-01-02T06:10:15.663317+00:00",
+     "last_seen": "2027-01-02T13:42:20.399874+00:00",
      "label": ""
     },
     {
@@ -125,7 +125,7 @@
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-12T07:37:28+02:00",
-     "last_seen": "2027-01-02T06:10:15.872275+00:00",
+     "last_seen": "2027-01-02T13:42:20.449942+00:00",
      "label": ""
     },
     {
@@ -182,7 +182,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-01T06:28:18+02:00",
-     "last_seen": "2027-01-02T06:10:15.640675+00:00",
+     "last_seen": "2027-01-02T13:42:20.389967+00:00",
      "label": ""
     },
     {
@@ -201,7 +201,7 @@
      "cpu_score": 6700,
      "baseline_price": null,
      "first_seen": "2026-09-26T07:57:51+02:00",
-     "last_seen": "2027-01-02T06:10:15.882159+00:00",
+     "last_seen": "2027-01-02T13:42:20.455203+00:00",
      "label": ""
     },
     {
@@ -220,7 +220,7 @@
      "cpu_score": 27000,
      "baseline_price": null,
      "first_seen": "2026-11-06T09:23:44.834462+00:00",
-     "last_seen": "2027-01-02T06:10:15.828735+00:00",
+     "last_seen": "2027-01-02T13:42:20.422331+00:00",
      "label": ""
     },
     {
@@ -239,7 +239,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-15T06:27:59+02:00",
-     "last_seen": "2027-01-02T06:10:15.826271+00:00",
+     "last_seen": "2027-01-02T13:42:20.419736+00:00",
      "label": ""
     },
     {
@@ -277,7 +277,7 @@
      "cpu_score": 9862,
      "baseline_price": null,
      "first_seen": "2026-09-21T19:09:04+02:00",
-     "last_seen": "2027-01-02T06:10:15.887298+00:00",
+     "last_seen": "2027-01-02T13:42:20.458146+00:00",
      "label": ""
     },
     {
@@ -296,7 +296,7 @@
      "cpu_score": 7173,
      "baseline_price": null,
      "first_seen": "2026-10-25T22:33:24.282983+00:00",
-     "last_seen": "2027-01-02T06:10:15.841480+00:00",
+     "last_seen": "2027-01-02T13:42:20.433211+00:00",
      "label": ""
     },
     {
@@ -315,7 +315,7 @@
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T08:18:39+01:00",
-     "last_seen": "2027-01-02T06:10:15.849058+00:00",
+     "last_seen": "2027-01-02T13:42:20.437441+00:00",
      "label": ""
     },
     {
@@ -387,11 +387,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-l14-gen2-14-i5-1135g7-16-gb-ram-256-gb-ssd",
      "title": "Lenovo Thinkpad L14 Gen2 | 14 | i5-1135G7 | 16 GB RAM | 256 GB SSD",
-     "published": "2027-01-02T06:10:24.912958+00:00",
+     "published": "2027-01-02T13:42:28.698600+00:00",
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-25T16:22:23.678253+00:00",
-     "last_seen": "2027-01-02T06:10:24.929972+00:00",
+     "last_seen": "2027-01-02T13:42:28.710553+00:00",
      "label": ""
     },
     {
@@ -410,7 +410,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-11-17T13:25:17.416988+00:00",
-     "last_seen": "2027-01-02T06:10:15.654853+00:00",
+     "last_seen": "2027-01-02T13:42:20.397321+00:00",
      "label": ""
     },
     {
@@ -429,7 +429,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-03T13:23:33.548918+00:00",
-     "last_seen": "2027-01-02T06:10:15.591177+00:00",
+     "last_seen": "2027-01-02T13:42:20.368399+00:00",
      "label": ""
     },
     {
@@ -444,11 +444,11 @@
      "source": "afb",
      "url": "https://www.afbshop.de/lenovo-thinkpad-t14-gen-2-amd/de-37.153-c/",
      "title": "Lenovo ThinkPad T14 Gen 2 AMD",
-     "published": "2027-01-02T06:10:33.349062+00:00",
+     "published": "2027-01-02T13:42:37.300420+00:00",
      "cpu_score": 15500,
      "baseline_price": null,
      "first_seen": "2026-12-06T00:03:17.400428+00:00",
-     "last_seen": "2027-01-02T06:10:33.362071+00:00",
+     "last_seen": "2027-01-02T13:42:37.308641+00:00",
      "label": ""
     },
     {
@@ -486,7 +486,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-05T17:58:22.522955+00:00",
-     "last_seen": "2027-01-02T06:10:15.583700+00:00",
+     "last_seen": "2027-01-02T13:42:20.361929+00:00",
      "label": ""
     },
     {
@@ -501,11 +501,11 @@
      "source": "afb",
      "url": "https://www.afbshop.de/lenovo-thinkpad-e14-gen-2-intel/de-39.839-c/",
      "title": "Lenovo ThinkPad E14 Gen 2 Intel",
-     "published": "2027-01-02T06:10:31.380542+00:00",
+     "published": "2027-01-02T13:42:35.322707+00:00",
      "cpu_score": 10000,
      "baseline_price": null,
      "first_seen": "2026-10-26T13:11:44.477553+00:00",
-     "last_seen": "2027-01-02T06:10:31.390302+00:00",
+     "last_seen": "2027-01-02T13:42:35.326727+00:00",
      "label": ""
     },
     {
@@ -549,7 +549,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-11-16T20:28:47.418392+00:00",
-     "last_seen": "2027-01-02T06:10:15.663317+00:00",
+     "last_seen": "2027-01-02T13:42:20.399874+00:00",
      "label": ""
     },
     {
@@ -587,7 +587,7 @@
      "cpu_score": 10100,
      "baseline_price": null,
      "first_seen": "2026-10-01T06:28:18+02:00",
-     "last_seen": "2027-01-02T06:10:15.640675+00:00",
+     "last_seen": "2027-01-02T13:42:20.389967+00:00",
      "label": ""
     },
     {
@@ -606,7 +606,7 @@
      "cpu_score": 6700,
      "baseline_price": null,
      "first_seen": "2026-09-26T07:57:51+02:00",
-     "last_seen": "2027-01-02T06:10:15.882159+00:00",
+     "last_seen": "2027-01-02T13:42:20.455203+00:00",
      "label": ""
     },
     {
@@ -625,7 +625,7 @@
      "cpu_score": 7173,
      "baseline_price": null,
      "first_seen": "2026-10-25T22:33:24.282983+00:00",
-     "last_seen": "2027-01-02T06:10:15.841480+00:00",
+     "last_seen": "2027-01-02T13:42:20.433211+00:00",
      "label": ""
     },
     {
@@ -644,7 +644,7 @@
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-10-25T08:18:39+01:00",
-     "last_seen": "2027-01-02T06:10:15.849058+00:00",
+     "last_seen": "2027-01-02T13:42:20.437441+00:00",
      "label": ""
     },
     {
@@ -682,7 +682,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-03T13:23:33.548918+00:00",
-     "last_seen": "2027-01-02T06:10:15.591177+00:00",
+     "last_seen": "2027-01-02T13:42:20.368399+00:00",
      "label": ""
     },
     {
@@ -701,7 +701,7 @@
      "cpu_score": 6300,
      "baseline_price": null,
      "first_seen": "2026-12-05T17:58:22.522955+00:00",
-     "last_seen": "2027-01-02T06:10:15.583700+00:00",
+     "last_seen": "2027-01-02T13:42:20.361929+00:00",
      "label": ""
     },
     {
@@ -735,11 +735,11 @@
      "source": "hardware-online-shop",
      "url": "https://www.hardware-online-shop.de/p/lenovo-thinkpad-t580-15-6-i5-8350u-16-gb-ram-256-gb-ssd-713019",
      "title": "Lenovo ThinkPad T580 | 15,6\" | i5-8350U | 16 GB RAM | 256 GB SSD Mehrere Varianten vorhanden",
-     "published": "2027-01-02T06:10:22.134282+00:00",
+     "published": "2027-01-02T13:42:25.231547+00:00",
      "cpu_score": 6076,
      "baseline_price": 229.0,
      "first_seen": "2026-12-14T07:52:37.303333+00:00",
-     "last_seen": "2027-01-02T06:10:22.155733+00:00",
+     "last_seen": "2027-01-02T13:42:26.043691+00:00",
      "label": ""
     }
    ]
